@@ -1,7 +1,10 @@
 # Custom_Rpi3_Image
 
-![bootfs format](/assets/Screenshot%20from%202026-07-20%2022-28-08.png)
-![rootfs format](/assets/Screenshot%20from%202026-07-20%2022-28-58.png)
+<div>
+<img src="assets/Screenshot%20from%202026-07-20%2022-28-08.png" width="300" alt="bootfs format">
+<img src="assets/Screenshot from 2026-07-20 22-28-58.png" width="300" alt="bootfs format">
+<div>
+
 ## Toolchain
 ### Download crosstool-NG source
 ```
